@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Armor sets](Armor-Sets)
+- [Crafting](Crafting)
+- [Configuration](Configuration)
+- [Models](Models)
+- [Changelog](Changelog)
