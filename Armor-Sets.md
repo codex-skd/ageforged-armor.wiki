@@ -10,7 +10,7 @@ Notes that apply to every set:
 - "Durability" is the durability factor passed to the armor material; the item's actual maximum durability is derived from it by Minecraft's per-slot armor multiplier.
 - Toughness and knockback resistance are `0.0` unless stated otherwise.
 - Rarity is derived from the material: knockback resistance above 0 → Epic, toughness 2 or higher → Rare, helmet defense 2 or higher → Uncommon, otherwise Common.
-- Each material declares an item tag `ageforged_armor:repair/<set>` as its repair ingredient. This branch does not ship the contents of those tags, so no specific repair item can be confirmed from the code. The Bamboo Hat is explicitly repaired with Bamboo.
+- No material repairs any piece: each material declares an intentionally empty `ageforged_armor:repair/<set>` tag, so a damaged piece can only be repaired by combining two identical pieces (see [Crafting](Crafting#repair)).
 - Set bonuses apply only while the full set is worn (server side). The effect is shown in the item tooltip with its per-slot checklist.
 
 ## Overview
@@ -43,7 +43,7 @@ Notes that apply to every set:
 | Enchantability | 15 |
 | Toughness | 0.0 |
 | Rarity | Common |
-| Repair | Bamboo |
+| Repair | Only by combining two identical pieces (anvil or crafting grid) |
 
 **Set bonus — Spirit of the Field:** "Associated with the O-Yoroi armor, it will make you more productive." Grants Haste I while wearing the Bamboo Hat together with the O-Yoroi chestplate, leggings and boots.
 

@@ -40,6 +40,4 @@ Notes:
 
 ## Repair
 
-Armor materials declare an item tag `ageforged_armor:repair/<set>` as their repair ingredient (for example `ageforged_armor:repair/anubis`). This branch does not ship the contents of those tags, so no specific repair item can be confirmed from the code.
-
-The Bamboo Hat is the exception that is fully defined in code: it is repaired with **Bamboo**, as shown in its tooltip.
+No material repairs any Ageforged Armor piece, the Bamboo Hat included. A damaged piece can only be repaired by combining two identical pieces in an anvil or in the crafting grid, as with any vanilla item that has durability.
