@@ -4,6 +4,22 @@ Summaries taken from the `CHANGELOG.md` of each branch. Newest first.
 
 ## 26.2 track
 
+### 1.2.11 — 2026-11-11
+- Game languages aligned with the 12 ecosystem standards plus `en_us`; new `es_mx`. All now have the 204 `en_us` keys (config screen was English-only) and translated set bonus texts.
+- Removed 19 non-standard language files that only had 69 keys.
+- Fixed 29 of 31 language files that were invalid JSON and never loaded.
+- Removed the misleading "Can be repaired with" tooltip line: pieces are repaired only by combining two identical pieces (anvil or crafting grid).
+- Creative tab and config title now show "Ageforged Armor" instead of "Armor of the Ages"; the creative tab name is no longer translated.
+
+### 1.2.10 — 2026-10-30
+- CurseForge variables moved to `docs/curseforge/project.env`. Documentation and tooling only; no new JAR (not uploaded to CurseForge).
+
+### 1.2.9 — 2026-10-29
+- CurseForge tokens are now read from user environment variables. Documentation and tooling only; no new JAR (not uploaded to CurseForge).
+
+### 1.2.8
+- YACL declared as a required dependency on CurseForge so the launcher installs it automatically. No gameplay changes.
+
 ### 1.2.7 — 2026-08-19
 - Updated NeoForge from 26.2.0.45-beta to 26.2.0.57.
 - JAR name now includes the loader version (`ageforged_armor-26.2-neoforge-26.2.0.57-1.2.7.jar`).
@@ -49,6 +65,22 @@ Summaries taken from the `CHANGELOG.md` of each branch. Newest first.
 - Initial port to Minecraft 26.2 / NeoForge 26.2.0.32-beta; YACL 3.9.6+26.2-neoforge.
 
 ## 26.1.2 track
+
+### 1.0.8 — 2026-11-11
+- Game languages aligned with the 12 ecosystem standards plus `en_us`; new `es_mx`. All now have the 204 `en_us` keys (config screen was English-only) and translated set bonus texts.
+- Removed 19 non-standard language files that only had 69 keys.
+- Fixed 29 of 31 language files that were invalid JSON and never loaded.
+- Removed the misleading "Can be repaired with" tooltip line: pieces are repaired only by combining two identical pieces (anvil or crafting grid).
+- Creative tab and config title now show "Ageforged Armor" instead of "Armor of the Ages"; the creative tab name is no longer translated.
+
+### 1.0.7 — 2026-10-30
+- CurseForge variables moved to `docs/curseforge/project.env`. Documentation and tooling only; no new JAR (not uploaded to CurseForge).
+
+### 1.0.6 — 2026-10-29
+- CurseForge tokens are now read from user environment variables. Documentation and tooling only; no new JAR (not uploaded to CurseForge).
+
+### 1.0.5
+- YACL declared as a required dependency on CurseForge so the launcher installs it automatically. No gameplay changes.
 
 ### 1.0.4 — 2026-08-12
 - JAR name now includes the loader version. Packaging and documentation only.
