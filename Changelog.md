@@ -4,6 +4,9 @@ Summaries taken from the `CHANGELOG.md` of each branch. Newest first.
 
 ## 26.2 track
 
+### 1.2.12 — 2026-12-03
+- Mod metadata: `iconFile` replaces the deprecated `logoFile` (removes the warning at load). New CurseForge description header. No gameplay changes.
+
 ### 1.2.11 — 2026-11-11
 - Game languages aligned with the 12 ecosystem standards plus `en_us`; new `es_mx`. All now have the 204 `en_us` keys (config screen was English-only) and translated set bonus texts.
 - Removed 19 non-standard language files that only had 69 keys.
@@ -65,6 +68,9 @@ Summaries taken from the `CHANGELOG.md` of each branch. Newest first.
 - Initial port to Minecraft 26.2 / NeoForge 26.2.0.32-beta; YACL 3.9.6+26.2-neoforge.
 
 ## 26.1.2 track
+
+### 1.0.9 — 2026-12-03
+- Mod metadata: `iconFile` replaces the deprecated `logoFile` (removes the warning at load). New CurseForge description header. No gameplay changes.
 
 ### 1.0.8 — 2026-11-11
 - Game languages aligned with the 12 ecosystem standards plus `en_us`; new `es_mx`. All now have the 204 `en_us` keys (config screen was English-only) and translated set bonus texts.

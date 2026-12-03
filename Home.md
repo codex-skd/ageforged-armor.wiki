@@ -6,8 +6,8 @@ Ageforged Armor adds 11 armor sets inspired by different cultures and eras of hi
 
 | Minecraft | Loader | Ageforged Armor | Branch |
 |---|---|---|---|
-| 26.2 | NeoForge 26.2.0.57 | 1.2.11 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 26.1.2 | NeoForge 26.1.2.78 | 1.0.8 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
+| 26.2 | NeoForge 26.2.0.57 | 1.2.12 | `minecraft/26.2/neoforge-26.2.0.57/main` |
+| 26.1.2 | NeoForge 26.1.2.78 | 1.0.9 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
 
 Both versions ship the same gameplay content: the same 11 armor sets and pieces, the same stats and config defaults, the same set-bonus effects, the same loot tables and the same skin variants. The two versions differ only in version numbers, loader targets, and the client rendering implementation: the 26.2 line builds its armor models on `PlayerModel` (so animation mods such as PlayerAnimationLib/BetterCombat stay in sync) and renders custom armor on non-player wearers such as Armor Stands and item preview tooltips, while the 26.1.2 line uses `HumanoidModel` and the older render signatures.
 
