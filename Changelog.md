@@ -4,6 +4,9 @@ Summaries taken from the `CHANGELOG.md` of each branch. Newest first.
 
 ## 26.2 track
 
+### 1.2.13 — 2026-12-03
+- New CurseForge description header layout. No gameplay changes.
+
 ### 1.2.12 — 2026-12-03
 - Mod metadata: `iconFile` replaces the deprecated `logoFile` (removes the warning at load). New CurseForge description header. No gameplay changes.
 
@@ -68,6 +71,9 @@ Summaries taken from the `CHANGELOG.md` of each branch. Newest first.
 - Initial port to Minecraft 26.2 / NeoForge 26.2.0.32-beta; YACL 3.9.6+26.2-neoforge.
 
 ## 26.1.2 track
+
+### 1.0.10 — 2026-12-03
+- New CurseForge description header layout. No gameplay changes.
 
 ### 1.0.9 — 2026-12-03
 - Mod metadata: `iconFile` replaces the deprecated `logoFile` (removes the warning at load). New CurseForge description header. No gameplay changes.
